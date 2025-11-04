@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <h2>SocialConnect</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="friends.html">Friends</a>
+                <a href="messages.html" class="active">Messages</a>
+                <a href="notifications.html">Notifications</a>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container" style="grid-template-columns: 1fr; max-width: 1000px; margin-top: 30px;">
+        <div class="messages-container">
+            <div class="conversations">
+                <div class="conversation active" onclick="selectConversation(this)">
+                    <img src="https://via.placeholder.com/50" alt="User 1">
+                    <div class="conversation-info">
+                        <h4>Alice Johnson</h4>
+                        <p>Hey! How are you?</p>
+                    </div>
+                </div>
+                <div class="conversation" onclick="selectConversation(this)">
+                    <img src="https://via.placeholder.com/50" alt="User 2">
+                    <div class="conversation-info">
+                        <h4>Bob Smith</h4>
+                        <p>See you tomorrow!</p>
+                    </div>
+                </div>
+                <div class="conversation" onclick="selectConversation(this)">
+                    <img src="https://via.placeholder.com/50" alt="User 3">
+                    <div class="conversation-info">
+                        <h4>Carol Williams</h4>
+                        <p>Thanks for your help!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-area">
+                <div class="chat-header">
+                    <img src="https://via.placeholder.com/40" alt="Current User">
+                    <h4>Alice Johnson</h4>
+                </div>
+
+                <div class="chat-messages">
+                    <div class="message received">
+                        <div class="message-content">Hey! How are you?</div>
+                    </div>
+                    <div class="message sent">
+                        <div class="message-content">I'm good! How about you?</div>
+                    </div>
+                    <div class="message received">
+                        <div class="message-content">Great! Working on my project.</div>
+                    </div>
+                </div>
+
+                <div class="chat-input">
+                    <input type="text" id="messageInput" placeholder="Type a message...">
+                    <button onclick="sendMessage()">Send</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <p>&copy; 2025 SocialConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

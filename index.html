@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialConnect - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <h2>SocialConnect</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="friends.html">Friends</a>
+                <a href="messages.html">Messages <span class="badge">3</span></a>
+                <a href="notifications.html">Notifications <span class="badge">5</span></a>
+            </div>
+            <div class="nav-search">
+                <input type="text" id="searchBox" placeholder="Search...">
+                <button onclick="searchContent()">Search</button>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <!-- Banner Section -->
+    <div class="banner">
+        <div class="banner-content">
+            <h1>Welcome to SocialConnect</h1>
+            <p>Connect with friends and share your moments!</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="card">
+                <h3>Trending Topics</h3>
+                <ul class="trending">
+                    <li>#WebDevelopment</li>
+                    <li>#JavaScript</li>
+                    <li>#FrontEnd</li>
+                    <li>#ReactJS</li>
+                    <li>#CSS</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="feed">
+            <!-- Create Post -->
+            <div class="card create-post">
+                <h3>Create Post</h3>
+                <textarea id="postText" placeholder="What's on your mind?"></textarea>
+                <div class="post-actions">
+                    <button onclick="addPhoto()">📷 Photo</button>
+                    <button onclick="addVideo()">🎥 Video</button>
+                    <button class="post-btn" onclick="createPost()">Post</button>
+                </div>
+            </div>
+
+            <!-- Posts -->
+            <div id="postsContainer"></div>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <div class="social-media">
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+        <p>&copy; 2025 SocialConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

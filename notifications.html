@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <h2>SocialConnect</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="friends.html">Friends</a>
+                <a href="messages.html">Messages</a>
+                <a href="notifications.html" class="active">Notifications</a>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container" style="grid-template-columns: 1fr; max-width: 800px;">
+        <div class="card">
+            <h3>Notifications</h3>
+        </div>
+
+        <div class="notification unread">
+            <img src="https://via.placeholder.com/50" alt="User">
+            <div class="notification-content">
+                <p><strong>Alice Johnson</strong> liked your post</p>
+                <div class="notification-time">5 minutes ago</div>
+            </div>
+        </div>
+
+        <div class="notification unread">
+            <img src="https://via.placeholder.com/50" alt="User">
+            <div class="notification-content">
+                <p><strong>Bob Smith</strong> commented on your photo</p>
+                <div class="notification-time">2 hours ago</div>
+            </div>
+        </div>
+
+        <div class="notification">
+            <img src="https://via.placeholder.com/50" alt="User">
+            <div class="notification-content">
+                <p><strong>Carol Williams</strong> sent you a friend request</p>
+                <div class="notification-time">1 day ago</div>
+            </div>
+        </div>
+
+        <div class="notification">
+            <img src="https://via.placeholder.com/50" alt="User">
+            <div class="notification-content">
+                <p><strong>David Brown</strong> shared your post</p>
+                <div class="notification-time">2 days ago</div>
+            </div>
+        </div>
+
+        <div class="notification">
+            <img src="https://via.placeholder.com/50" alt="User">
+            <div class="notification-content">
+                <p><strong>Emma Davis</strong> mentioned you in a comment</p>
+                <div class="notification-time">3 days ago</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <p>&copy; 2025 SocialConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <h2>SocialConnect</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="profile.html" class="active">Profile</a>
+                <a href="friends.html">Friends</a>
+                <a href="messages.html">Messages</a>
+                <a href="notifications.html">Notifications</a>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container" style="grid-template-columns: 1fr; max-width: 900px;">
+        <div class="profile-header">
+            <div class="profile-cover"></div>
+            <div class="profile-info">
+                <img src="https://via.placeholder.com/150" alt="Profile" class="profile-pic">
+                <div class="profile-details">
+                    <h2>Your Name</h2>
+                    <p>Web Developer | Tech Enthusiast</p>
+                    <div class="profile-stats">
+                        <div class="stat">
+                            <div class="stat-number">234</div>
+                            <div class="stat-label">Posts</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">1.2K</div>
+                            <div class="stat-label">Friends</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">543</div>
+                            <div class="stat-label">Following</div>
+                        </div>
+                    </div>
+                    <button class="edit-profile-btn" onclick="editProfile()">Edit Profile</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>About</h3>
+            <p>📍 Lives in: New York, USA</p>
+            <p>💼 Works at: Tech Company</p>
+            <p>🎓 Studied at: University Name</p>
+        </div>
+
+        <div class="card">
+            <h3>Photos</h3>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;">
+                <img src="https://via.placeholder.com/200" style="width: 100%; border-radius: 8px;">
+                <img src="https://via.placeholder.com/200" style="width: 100%; border-radius: 8px;">
+                <img src="https://via.placeholder.com/200" style="width: 100%; border-radius: 8px;">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <p>&copy; 2025 SocialConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

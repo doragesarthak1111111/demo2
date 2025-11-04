@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends - SocialConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" onclick="location.href='index.html'">
+                <h2>SocialConnect</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="profile.html">Profile</a>
+                <a href="friends.html" class="active">Friends</a>
+                <a href="messages.html">Messages</a>
+                <a href="notifications.html">Notifications</a>
+            </div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container" style="grid-template-columns: 1fr; max-width: 1000px;">
+        <div class="card">
+            <h3>Friends (234)</h3>
+            <input type="text" placeholder="Search friends..." style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; margin-bottom: 20px;">
+        </div>
+
+        <div class="friends-grid">
+            <div class="friend-card">
+                <img src="https://via.placeholder.com/80" alt="Friend 1">
+                <h4>Alice Johnson</h4>
+                <p>42 mutual friends</p>
+                <button>Message</button>
+            </div>
+            <div class="friend-card">
+                <img src="https://via.placeholder.com/80" alt="Friend 2">
+                <h4>Bob Smith</h4>
+                <p>38 mutual friends</p>
+                <button>Message</button>
+            </div>
+            <div class="friend-card">
+                <img src="https://via.placeholder.com/80" alt="Friend 3">
+                <h4>Carol Williams</h4>
+                <p>27 mutual friends</p>
+                <button>Message</button>
+            </div>
+            <div class="friend-card">
+                <img src="https://via.placeholder.com/80" alt="Friend 4">
+                <h4>David Brown</h4>
+                <p>19 mutual friends</p>
+                <button>Message</button>
+            </div>
+            <div class="friend-card">
+                <img src="https://via.placeholder.com/80" alt="Friend 5">
+                <h4>Emma Davis</h4>
+                <p>56 mutual friends</p>
+                <button>Message</button>
+            </div>
+            <div class="friend-card">
+                <img src="https://via.placeholder.com/80" alt="Friend 6">
+                <h4>Frank Miller</h4>
+                <p>34 mutual friends</p>
+                <button>Message</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <p>&copy; 2025 SocialConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
